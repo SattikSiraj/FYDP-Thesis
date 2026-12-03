@@ -1,0 +1,25 @@
+{
+  "run_id": "esm35m-bin-single-s2",
+  "condition": "esm35m-single",
+  "seed": 2,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.9091960787773132,
+    "center/test_metric": 0.8976557850837708
+  },
+  "config_sha256": "a97efe3fef595b6dad32e787a97d04b586b5877905e918dc9ba723307aa4482d",
+  "detail": {
+    "condition": "esm35m-bin-single-s2",
+    "center": "bin",
+    "aux": [],
+    "encoder": "esm35m",
+    "seed": 2,
+    "lam": 1.0,
+    "best_val": 0.9091960787773132,
+    "best_at_step": 243,
+    "test": 0.8976557850837708,
+    "steps": 486,
+    "peak_gb": 5.200838565826416,
+    "minutes": 3.4025591651598615
+  }
+}

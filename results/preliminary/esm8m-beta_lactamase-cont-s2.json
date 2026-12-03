@@ -1,0 +1,29 @@
+{
+  "run_id": "esm8m-beta_lactamase-cont-s2",
+  "condition": "esm8m-cont",
+  "seed": 2,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.25515046240812234,
+    "center/test_metric": 0.29272610079885847,
+    "aux/cont_prec_at_L5": 0.14448635280132294
+  },
+  "config_sha256": "b678dc88b9252571a9e5547e3191267c6f310691ca6e401676859add588a5f9c",
+  "detail": {
+    "condition": "esm8m-beta_lactamase-cont-s2",
+    "center": "beta_lactamase",
+    "aux": [
+      "cont"
+    ],
+    "encoder": "esm8m",
+    "seed": 2,
+    "lam": 1.0,
+    "best_val": 0.25515046240812234,
+    "best_at_step": 325,
+    "test": 0.29272610079885847,
+    "steps": 520,
+    "peak_gb": 1.046766757965088,
+    "minutes": 1.5764678041140239,
+    "aux_cont_prec_at_L5": 0.14448635280132294
+  }
+}

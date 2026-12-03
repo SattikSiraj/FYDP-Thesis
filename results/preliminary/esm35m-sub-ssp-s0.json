@@ -1,0 +1,27 @@
+{
+  "run_id": "esm35m-sub-ssp-s0",
+  "condition": "esm35m-ssp",
+  "seed": 0,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.7435076236724854,
+    "center/test_metric": 0.7385503053665161
+  },
+  "config_sha256": "19102fcbf7d349f62cd49224b5581389cd7010fdf40baa2fb33c0c33cdc0d88c",
+  "detail": {
+    "condition": "esm35m-sub-ssp-s0",
+    "center": "sub",
+    "aux": [
+      "ssp"
+    ],
+    "encoder": "esm35m",
+    "seed": 0,
+    "lam": 1.0,
+    "best_val": 0.7435076236724854,
+    "best_at_step": 1048,
+    "test": 0.7385503053665161,
+    "steps": 1054,
+    "peak_gb": 5.200838565826416,
+    "minutes": 9.597065405050914
+  }
+}

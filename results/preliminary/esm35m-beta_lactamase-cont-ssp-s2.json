@@ -1,0 +1,30 @@
+{
+  "run_id": "esm35m-beta_lactamase-cont-ssp-s2",
+  "condition": "esm35m-cont-ssp",
+  "seed": 2,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.34617985250428546,
+    "center/test_metric": 0.410405564189465,
+    "aux/cont_prec_at_L5": 0.21479083597660065
+  },
+  "config_sha256": "34ab586164a84d4417a929045156216b3f8016c801f3e5c08c5b0dfbd9f590ae",
+  "detail": {
+    "condition": "esm35m-beta_lactamase-cont-ssp-s2",
+    "center": "beta_lactamase",
+    "aux": [
+      "cont",
+      "ssp"
+    ],
+    "encoder": "esm35m",
+    "seed": 2,
+    "lam": 0.5,
+    "best_val": 0.34617985250428546,
+    "best_at_step": 520,
+    "test": 0.410405564189465,
+    "steps": 520,
+    "peak_gb": 3.8641247749328613,
+    "minutes": 4.117330201466879,
+    "aux_cont_prec_at_L5": 0.21479083597660065
+  }
+}

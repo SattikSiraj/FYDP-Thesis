@@ -1,0 +1,25 @@
+{
+  "run_id": "esm8m-bin-single-s2",
+  "condition": "esm8m-single",
+  "seed": 2,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.9074609875679016,
+    "center/test_metric": 0.8993710875511169
+  },
+  "config_sha256": "6c9427c64f333ce156b43a4deae1b4d59224744409ca28f888dca33cd867b8c4",
+  "detail": {
+    "condition": "esm8m-bin-single-s2",
+    "center": "bin",
+    "aux": [],
+    "encoder": "esm8m",
+    "seed": 2,
+    "lam": 1.0,
+    "best_val": 0.9074609875679016,
+    "best_at_step": 648,
+    "test": 0.8993710875511169,
+    "steps": 648,
+    "peak_gb": 1.805452823638916,
+    "minutes": 1.7983498613039652
+  }
+}

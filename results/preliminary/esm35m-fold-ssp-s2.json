@@ -1,0 +1,27 @@
+{
+  "run_id": "esm35m-fold-ssp-s2",
+  "condition": "esm35m-ssp",
+  "seed": 2,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.34646740555763245,
+    "center/test_metric": 0.24373258650302887
+  },
+  "config_sha256": "1f29714c8f5adb3551a6ff71a66581d5ecf128e23cc99ea379797b4445a3db96",
+  "detail": {
+    "condition": "esm35m-fold-ssp-s2",
+    "center": "fold",
+    "aux": [
+      "ssp"
+    ],
+    "encoder": "esm35m",
+    "seed": 2,
+    "lam": 1.0,
+    "best_val": 0.34646740555763245,
+    "best_at_step": 1536,
+    "test": 0.24373258650302887,
+    "steps": 1540,
+    "peak_gb": 4.211316108703613,
+    "minutes": 9.579406630992889
+  }
+}

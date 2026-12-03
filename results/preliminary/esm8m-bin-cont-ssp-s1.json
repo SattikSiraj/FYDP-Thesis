@@ -1,0 +1,30 @@
+{
+  "run_id": "esm8m-bin-cont-ssp-s1",
+  "condition": "esm8m-cont-ssp",
+  "seed": 1,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.9057258367538452,
+    "center/test_metric": 0.8862206935882568,
+    "aux/cont_prec_at_L5": 0.1611088067293167
+  },
+  "config_sha256": "246105e4eda14d6eae08f5597e5877ec40febef8ee63162393f87247d413f849",
+  "detail": {
+    "condition": "esm8m-bin-cont-ssp-s1",
+    "center": "bin",
+    "aux": [
+      "cont",
+      "ssp"
+    ],
+    "encoder": "esm8m",
+    "seed": 1,
+    "lam": 0.5,
+    "best_val": 0.9057258367538452,
+    "best_at_step": 648,
+    "test": 0.8862206935882568,
+    "steps": 648,
+    "peak_gb": 1.8223671913146973,
+    "minutes": 8.461986128489176,
+    "aux_cont_prec_at_L5": 0.1611088067293167
+  }
+}

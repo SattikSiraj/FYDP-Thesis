@@ -1,0 +1,30 @@
+{
+  "run_id": "esm8m-fold-cont-ssp-s2",
+  "condition": "esm8m-cont-ssp",
+  "seed": 2,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.2540760934352875,
+    "center/test_metric": 0.2130919247865677,
+    "aux/cont_prec_at_L5": 0.16470381617546082
+  },
+  "config_sha256": "72deca85d1a82b5d9d607c1dd31eac5e6ec18fcec06d1e130b48c3bd19f04d2b",
+  "detail": {
+    "condition": "esm8m-fold-cont-ssp-s2",
+    "center": "fold",
+    "aux": [
+      "cont",
+      "ssp"
+    ],
+    "encoder": "esm8m",
+    "seed": 2,
+    "lam": 0.5,
+    "best_val": 0.2540760934352875,
+    "best_at_step": 1536,
+    "test": 0.2130919247865677,
+    "steps": 1540,
+    "peak_gb": 1.8223671913146973,
+    "minutes": 19.385821620623272,
+    "aux_cont_prec_at_L5": 0.16470381617546082
+  }
+}

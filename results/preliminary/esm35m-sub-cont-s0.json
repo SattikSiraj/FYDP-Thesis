@@ -1,0 +1,29 @@
+{
+  "run_id": "esm35m-sub-cont-s0",
+  "condition": "esm35m-cont",
+  "seed": 0,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.750622570514679,
+    "center/test_metric": 0.7454020977020264,
+    "aux/cont_prec_at_L5": 0.159905344247818
+  },
+  "config_sha256": "c3e1c9e477102573f29d75e4a75514ac7420670bc73bc084c2e08709f34dd671",
+  "detail": {
+    "condition": "esm35m-sub-cont-s0",
+    "center": "sub",
+    "aux": [
+      "cont"
+    ],
+    "encoder": "esm35m",
+    "seed": 0,
+    "lam": 1.0,
+    "best_val": 0.750622570514679,
+    "best_at_step": 1048,
+    "test": 0.7454020977020264,
+    "steps": 1054,
+    "peak_gb": 5.200838565826416,
+    "minutes": 10.552027408281962,
+    "aux_cont_prec_at_L5": 0.159905344247818
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": "esm8m-beta_lactamase-cont-ssp-s1",
+  "condition": "esm8m-cont-ssp",
+  "seed": 1,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.2753356260579525,
+    "center/test_metric": 0.34812413629565037,
+    "aux/cont_prec_at_L5": 0.20304656028747559
+  },
+  "config_sha256": "b7ba7ffffb5fc5f673038c594b431112b076a3a53ac2209933c05482734f2d04",
+  "detail": {
+    "condition": "esm8m-beta_lactamase-cont-ssp-s1",
+    "center": "beta_lactamase",
+    "aux": [
+      "cont",
+      "ssp"
+    ],
+    "encoder": "esm8m",
+    "seed": 1,
+    "lam": 0.5,
+    "best_val": 0.2753356260579525,
+    "best_at_step": 520,
+    "test": 0.34812413629565037,
+    "steps": 520,
+    "peak_gb": 1.3813080787658691,
+    "minutes": 3.6425893028577168,
+    "aux_cont_prec_at_L5": 0.20304656028747559
+  }
+}

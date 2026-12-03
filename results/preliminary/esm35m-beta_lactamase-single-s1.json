@@ -1,0 +1,25 @@
+{
+  "run_id": "esm35m-beta_lactamase-single-s1",
+  "condition": "esm35m-single",
+  "seed": 1,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.43822145480004343,
+    "center/test_metric": 0.4456018595688564
+  },
+  "config_sha256": "25509bfa28b45dbe4ab98bcbeb61ba98f63fc02a39dcfab62d39e9eef651df48",
+  "detail": {
+    "condition": "esm35m-beta_lactamase-single-s1",
+    "center": "beta_lactamase",
+    "aux": [],
+    "encoder": "esm35m",
+    "seed": 1,
+    "lam": 1.0,
+    "best_val": 0.43822145480004343,
+    "best_at_step": 520,
+    "test": 0.4456018595688564,
+    "steps": 520,
+    "peak_gb": 1.8223671913146973,
+    "minutes": 1.448124384880066
+  }
+}

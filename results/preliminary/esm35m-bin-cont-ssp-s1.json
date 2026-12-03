@@ -1,0 +1,30 @@
+{
+  "run_id": "esm35m-bin-cont-ssp-s1",
+  "condition": "esm35m-cont-ssp",
+  "seed": 1,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.9213418364524841,
+    "center/test_metric": 0.9085191488265991,
+    "aux/cont_prec_at_L5": 0.18967007100582123
+  },
+  "config_sha256": "e36ba74e3016cbef36b809ccbfdee9eca3069f7941ec840c11e3f2efb61b7e23",
+  "detail": {
+    "condition": "esm35m-bin-cont-ssp-s1",
+    "center": "bin",
+    "aux": [
+      "cont",
+      "ssp"
+    ],
+    "encoder": "esm35m",
+    "seed": 1,
+    "lam": 0.5,
+    "best_val": 0.9213418364524841,
+    "best_at_step": 648,
+    "test": 0.9085191488265991,
+    "steps": 648,
+    "peak_gb": 5.200838565826416,
+    "minutes": 7.58790693283081,
+    "aux_cont_prec_at_L5": 0.18967007100582123
+  }
+}

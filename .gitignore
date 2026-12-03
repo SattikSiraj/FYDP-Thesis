@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Data (download with src/download_data.py, see data/README.md)
+data/*
+!data/README.md
+
+# Training outputs and model weights
+runs/
+runs_*/
+checkpoints/
+ckpt/
+adapters/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.lmdb/
+*.zip
+*.tar.gz
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

@@ -1,0 +1,25 @@
+{
+  "run_id": "esm35m-fold-single-s1",
+  "condition": "esm35m-single",
+  "seed": 1,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.385869562625885,
+    "center/test_metric": 0.2827298045158386
+  },
+  "config_sha256": "b01b49e1db3acf0ab21b670feacf521d3c9fd6376893d9f1999e44c224b82406",
+  "detail": {
+    "condition": "esm35m-fold-single-s1",
+    "center": "fold",
+    "aux": [],
+    "encoder": "esm35m",
+    "seed": 1,
+    "lam": 1.0,
+    "best_val": 0.385869562625885,
+    "best_at_step": 1536,
+    "test": 0.2827298045158386,
+    "steps": 1540,
+    "peak_gb": 3.8641247749328613,
+    "minutes": 5.470728607972463
+  }
+}

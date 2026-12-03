@@ -1,0 +1,29 @@
+{
+  "run_id": "esm8m-bin-cont-s1",
+  "condition": "esm8m-cont",
+  "seed": 1,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.9045690894126892,
+    "center/test_metric": 0.8879359364509583,
+    "aux/cont_prec_at_L5": 0.10809468477964401
+  },
+  "config_sha256": "0cae64bd5c806bb7321bfc9dfd7931c8747ca15a05fe1396e34d39eb51378ab0",
+  "detail": {
+    "condition": "esm8m-bin-cont-s1",
+    "center": "bin",
+    "aux": [
+      "cont"
+    ],
+    "encoder": "esm8m",
+    "seed": 1,
+    "lam": 1.0,
+    "best_val": 0.9045690894126892,
+    "best_at_step": 648,
+    "test": 0.8879359364509583,
+    "steps": 648,
+    "peak_gb": 1.805452823638916,
+    "minutes": 3.3080220659573873,
+    "aux_cont_prec_at_L5": 0.10809468477964401
+  }
+}

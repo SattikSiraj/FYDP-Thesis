@@ -1,0 +1,25 @@
+{
+  "run_id": "esm8m-sub-single-s0",
+  "condition": "esm8m-single",
+  "seed": 0,
+  "status": "finished",
+  "metrics": {
+    "center/val_metric": 0.6769832968711853,
+    "center/test_metric": 0.6732780337333679
+  },
+  "config_sha256": "2c27958b6015a12a0f033763689ef4ccf13c1d7f7c14e435ff677c6d64b05554",
+  "detail": {
+    "condition": "esm8m-sub-single-s0",
+    "center": "sub",
+    "aux": [],
+    "encoder": "esm8m",
+    "seed": 0,
+    "lam": 1.0,
+    "best_val": 0.6769832968711853,
+    "best_at_step": 1048,
+    "test": 0.6732780337333679,
+    "steps": 1054,
+    "peak_gb": 1.805452823638916,
+    "minutes": 2.895573929945628
+  }
+}
